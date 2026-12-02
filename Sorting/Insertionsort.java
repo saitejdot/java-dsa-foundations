@@ -19,7 +19,7 @@ public class InsertionSort {
     }
 
     public static void main(String[] args) {
-        int[] data = {};
+        int[] data = {7,2,9,4,6,5};
         insertionSort(data);
         System.out.println("Sorted Array: " + Arrays.toString(data));
     }
