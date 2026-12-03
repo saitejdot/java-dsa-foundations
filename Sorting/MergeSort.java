@@ -50,7 +50,6 @@ public class MergeSort {
         
         int[] data = new int[n];
         for{
-            
         }
         mergeSort(data);
         System.out.println("Sorted Array: " + Arrays.toString(data));
