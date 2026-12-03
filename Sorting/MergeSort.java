@@ -48,7 +48,7 @@ public class MergeSort {
         Scanner sc=new Scanner(System.in);
         int n=sc.nextInt();
         
-        int[] data = 
+        int[] data = new Int[]
         mergeSort(data);
         System.out.println("Sorted Array: " + Arrays.toString(data));
     }
