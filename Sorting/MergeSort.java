@@ -1,5 +1,5 @@
 import java.util.Arrays;
-import 
+import java.util.Scanner;
 
 public class MergeSort {
     public static void mergeSort(int[] arr) {
