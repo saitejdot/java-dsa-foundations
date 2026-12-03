@@ -13,7 +13,7 @@ public class InsertionSort {
                 arr[j + 1] = arr[j];
                 j = j - 1;
             }
-            // Place key at after the element just smaller than it
+            
             arr[j + 1] = key;
         }
     }
