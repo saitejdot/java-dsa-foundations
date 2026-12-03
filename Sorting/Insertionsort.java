@@ -21,6 +21,7 @@ public class InsertionSort {
 
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
+        System.out.println()
         int n=sc.nextInt();
         
         int[] data = new int[n];
