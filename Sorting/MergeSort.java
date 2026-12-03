@@ -48,7 +48,7 @@ public class MergeSort {
         Scanner sc=new Scanner(System.in);
         int n=sc.nextInt();
 
-        System.out.println()
+        System.out.println("Enter ")
         
         int[] data = new int[n];
         for(int i=0;i<n;i++){
