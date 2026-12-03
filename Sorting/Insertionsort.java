@@ -3,7 +3,7 @@ import java.util.Arrays;
 public class InsertionSort {
     public static void insertionSort(int[] arr) {
         int n = arr.length;
-        // Start from the second element (index 1)
+        
         for (int i = 1; i < n; i++) {
             int key = arr[i];
             int j = i - 1;
