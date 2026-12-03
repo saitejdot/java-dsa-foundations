@@ -11,7 +11,7 @@ public class MergeSort {
             return;
         }
 
-        int middle = left + (right - left) / 2;
+        int mid = left + (right - left) / 2;
         mergeSort(arr, temp, left, middle);
         mergeSort(arr, temp, middle + 1, right);
         merge(arr, temp, left, middle, right);
