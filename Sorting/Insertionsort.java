@@ -1,4 +1,5 @@
 import java.util.Arrays;
+import java.util.Scanner;
 
 public class InsertionSort {
     public static void insertionSort(int[] arr) {
@@ -19,7 +20,13 @@ public class InsertionSort {
     }
 
     public static void main(String[] args) {
-        int[] data = {7,2,9,4,6,5};
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        
+        int[] data = new int[n];
+        for(int i=0;i<n;i++){
+            data[i]=sc.nextInt();
+        }
         insertionSort(data);
         System.out.println("Sorted Array: " + Arrays.toString(data));
     }
