@@ -44,7 +44,7 @@ public class MergeSort {
     }
 
     public static void main(String[] args) {
-        int[] data = {
+        int[] data = {38,}
         mergeSort(data);
         System.out.println("Sorted Array: " + Arrays.toString(data));
     }
