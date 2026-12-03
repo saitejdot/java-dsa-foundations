@@ -50,7 +50,7 @@ public class MergeSort {
         
         int[] data = new int[n];
         for(int i=0;i<n;i++){
-            data[i]
+            data[i]=sc.nextInt()
         }
         mergeSort(data);
         System.out.println("Sorted Array: " + Arrays.toString(data));
