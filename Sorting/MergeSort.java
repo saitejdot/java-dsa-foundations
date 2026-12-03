@@ -49,7 +49,9 @@ public class MergeSort {
         int n=sc.nextInt();
         
         int[] data = new int[n];
-        for
+        for{
+            
+        }
         mergeSort(data);
         System.out.println("Sorted Array: " + Arrays.toString(data));
     }
