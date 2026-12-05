@@ -1,4 +1,4 @@
 public class Array {
-    public static void main
+    public static void main()
     
 }
